@@ -1,0 +1,20 @@
+# Selenium for browser automation
+selenium==4.15.0
+
+# Pytest for running tests
+pytest==7.4.0
+
+# Pytest HTML plugin for reports
+pytest-html==4.1.1
+
+# Faker for generating fake data
+Faker==18.9.0
+
+# Optional: useful extras
+pytest-xdist==3.3.1        # parallel test execution
+pytest-rerunfailures==10.3 # rerun failed tests automatically
+
+# ChromeDriver auto-installer
+chromedriver-autoinstaller==0.7.1
+
+webdriver_manager
